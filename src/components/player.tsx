@@ -132,7 +132,7 @@ export function PlayerView() {
 
       <div className={cn("deck", (playing || connecting) && "playing")}>
         <div className="deck-head">
-          <span>ДЕКА · БУНКЕР 36</span>
+          <span>ДЕКА · NIGHT DRIVE</span>
           <span className={cn("deck-state", connecting && "wait", playing && "on", playbackError && "err")}>
             {connLabel}
           </span>
