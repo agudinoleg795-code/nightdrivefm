@@ -49,8 +49,8 @@ export function parseTrack(s: RadioStatus): { title: string; artist: string } {
     if (!artist) artist = s.song.slice(0, i).trim();
     if (!title) title = s.song.slice(i + 3).trim();
   }
-  if (!title) title = (s.song || "").trim() || "БУНКЕР 36";
-  return { title, artist: artist || "Рок из-под земли" };
+  if (!title) title = (s.song || "").trim() || "NIGHT DRIVE FM";
+  return { title, artist: artist || "Ночной эфир · Synthwave 24/7" };
 }
 
 export function isOnAir(status: RadioStatus | null): boolean {
