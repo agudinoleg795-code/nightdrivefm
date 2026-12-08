@@ -151,7 +151,7 @@ export function EtherView() {
   );
 }
 
-/* ==================== РАЦИЯ ==================== */
+/* ==================== ЧАТ ==================== */
 export function ChatView({
   chat,
   nick,
@@ -196,7 +196,7 @@ export function ChatView({
       <div className="chat-top">
         <div>
           <div className="chat-title">
-            РАЦИЯ<span>.</span>
+            ЧАТ<span>.</span>
           </div>
           <div className="chat-sub">ОТКРЫТЫЙ КАНАЛ СВЯЗИ</div>
         </div>
