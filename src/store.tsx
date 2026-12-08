@@ -45,7 +45,8 @@ export function useRadio(): RadioContextValue {
   return ctx;
 }
 
-const LOADING_TITLE = "Загрузка эфира...";
+const LOADING_TITLE = "Midnight Run — Synthwave Mix";
+
 const FALLBACK_TEXT = "32 kbps сейчас недоступен — играет основной 128 kbps. Проверим автоматически.";
 
 /** Проверка живого аудиопотока без CORS-ограничений (через media-элемент). */
