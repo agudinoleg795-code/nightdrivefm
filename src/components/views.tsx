@@ -308,7 +308,7 @@ export function ChatView({
   );
 }
 
-/* ==================== БУНКЕР ==================== */
+/* ==================== О РАДИО ==================== */
 export function BunkerView({ online }: { online: number }) {
   const { tab, status, quality, quality32Available } = useRadio();
   const [copied, setCopied] = useState(false);
@@ -338,9 +338,9 @@ export function BunkerView({ online }: { online: number }) {
     <section className={cn("view", tab === "bunker" && "active")}>
       <div className="view-head">
         <div>
-          <div className="eyebrow">ДОСЬЕ УЗЛА</div>
+          <div className="eyebrow">ИНФОРМАЦИЯ</div>
           <h1 className="view-title">
-            БУНКЕР<span>.</span>
+            О РАДИО<span>.</span>
           </h1>
         </div>
         <span className={cn("live-chip", !onAir && "offline")}>
@@ -350,24 +350,24 @@ export function BunkerView({ online }: { online: number }) {
       </div>
 
       <div className="poster">
-        <img className="poster-img" src={IMAGES.room} alt="Радиоузел Бункер 36" draggable={false} />
+        <img className="poster-img" src={IMAGES.room} alt="Night Drive FM" draggable={false} />
         <div className="poster-overlay" />
         <div className="poster-top">
-          <span className="stamp">ДОСЬЕ · 036</span>
-          <div className="poster-emblem">36</div>
+          <span className="stamp">FM · 24/7</span>
+          <div className="poster-emblem">ND</div>
         </div>
         <div className="poster-bottom">
-          <div className="poster-kicker">ОНЛАЙН-ВЕЩАНИЕ • ПОДЗЕМЕЛЬЕ</div>
+          <div className="poster-kicker">ОНЛАЙН-ВЕЩАНИЕ • НОЧНОЙ ГОРОД</div>
           <div className="poster-title">
-            БУНКЕР <span>36</span>
+            NIGHT <span>DRIVE</span>
           </div>
-          <div className="poster-sub">РОК ИЗ-ПОД ЗЕМЛИ • 24/7</div>
+          <div className="poster-sub">СИНТВЕЙВ И ЭЛЕКТРОНИКА • 24/7</div>
         </div>
       </div>
 
       <p className="about">
-        Независимое подземное онлайн-радио. <b>Круглосуточный эфир без цензуры</b>: тяжёлые риффы, андеграунд и
-        живое общение сталкеров в прямом эфире.
+        Атмосферное онлайн-радио для ночных поездок и работы. <b>Круглосуточный эфир без рекламы</b>: синтвейв,
+        ретровейв, чиллаут и живой чат слушателей.
       </p>
 
       <div className="stats">
@@ -380,13 +380,13 @@ export function BunkerView({ online }: { online: number }) {
           <div className="stat-value">{(status?.djname || "AUTO-DJ").toUpperCase()}</div>
         </div>
         <div className="stat">
-          <div className="stat-label">В бункере</div>
+          <div className="stat-label">В эфире</div>
           <div className="stat-value">
             {online} {listenersWord(online)}
           </div>
         </div>
         <div className="stat">
-          <div className="stat-label">Статус узла</div>
+          <div className="stat-label">Статус потока</div>
           <div className={cn("stat-value", onAir ? "green" : "red")}>{onAir ? "АКТИВЕН" : "ОФФЛАЙН"}</div>
         </div>
       </div>
@@ -425,8 +425,8 @@ export function BunkerView({ online }: { online: number }) {
       <a href={VK_URL} target="_blank" rel="noopener noreferrer" className="vk-link">
         <span className="vk-mark">VK</span>
         <span className="vk-info">
-          <span className="vk-title">Официальная группа ВКонтакте</span>
-          <span className="vk-sub">НОВОСТИ • РЕЛИЗЫ • ЭФИР</span>
+          <span className="vk-title">Официальное сообщество ВКонтакте</span>
+          <span className="vk-sub">ТРЕКИ • ПОДБОРКИ • ЭФИР</span>
         </span>
         <ArrowUpRightIcon />
       </a>
@@ -437,7 +437,8 @@ export function BunkerView({ online }: { online: number }) {
       </button>
       <div className="stream-url">{url}</div>
 
-      <div className="footer-note">ОНЛАЙН-РАДИО • 24/7 • БУНКЕР 36</div>
+      <div className="footer-note">ОНЛАЙН-РАДИО • 24/7 • NIGHT DRIVE FM</div>
     </section>
   );
 }
+  
