@@ -24,16 +24,16 @@ export function getSid(): string {
 }
 
 export function getNick(): string {
-  let n = localStorage.getItem("b36_nick");
+  let n = localStorage.getItem("nd_nick");
   if (!n) {
-    n = "Сталкер-" + Math.floor(100 + Math.random() * 900);
-    localStorage.setItem("b36_nick", n);
+    n = "Driver-" + Math.floor(100 + Math.random() * 900);
+    localStorage.setItem("nd_nick", n);
   }
   return n;
 }
 
 export function saveNick(n: string): void {
-  localStorage.setItem("b36_nick", n);
+  localStorage.setItem("nd_nick", n);
 }
 
 function timeNow(): string {
