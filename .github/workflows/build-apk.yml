@@ -43,6 +43,8 @@ jobs:
         run: |
           cd android
           chmod +x gradlew
+          printf '\nconfigurations.all { exclude group: "org.jetbrains.kotlin", module: "kotlin-stdlib-jdk7"; exclude group: "org.jetbrains.kotlin", module: "kotlin-stdlib-jdk8" }\n' >> app/build.gradle
+          
           ./gradlew assembleDebug
 
       - name: Upload APK
