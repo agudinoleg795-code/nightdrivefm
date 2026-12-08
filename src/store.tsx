@@ -443,7 +443,7 @@ export function RadioProvider({ children }: { children: React.ReactNode }) {
 
   const nextSong = useMemo(() => {
     const n = status?.nextsongs?.[0]?.song?.trim();
-    return n || "Автоподбор эфира Бункер 36";
+    return n || "Night Drive";
   }, [status]);
 
   const history = useMemo(
