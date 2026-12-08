@@ -1,5 +1,5 @@
 // Чат и онлайн-присутствие через Firebase Realtime Database (REST)
-export const FB_BASE = "https://bunker36-5909b-default-rtdb.firebaseio.com";
+export const FB_BASE = "https://bunker36-5909b-default-rtdb.firebaseio.com/nightdrive";
 
 export interface ReplyTo {
   nick: string;
