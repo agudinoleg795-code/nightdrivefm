@@ -115,7 +115,7 @@ export function RadioProvider({ children }: { children: React.ReactNode }) {
   const prevVolRef = useRef(0.85);
 
   const track = useMemo(
-    () => (status ? parseTrack(status) : { title: LOADING_TITLE, artist: "БУНКЕР 36" }),
+    () => (status ? parseTrack(status) : { title: LOADING_TITLE, artist: "NIGHT DRIVE" }),
     [status],
   );
 
