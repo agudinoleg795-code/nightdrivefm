@@ -458,7 +458,7 @@ input {
 }
 
 .hero::before {
-  content: "36";
+  content: "ND";
   position: absolute;
   z-index: 2;
   right: 6px;
