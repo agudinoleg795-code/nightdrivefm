@@ -2853,3 +2853,66 @@ input {
     transition-duration: 0.01ms !important;
   }
 }
+/* ==================== NIGHT DRIVE NEON PINK OVERRIDES ==================== */
+:root {
+  --line: rgba(255, 42, 133, 0.32) !important;
+  --line-soft: rgba(0, 229, 255, 0.14) !important;
+  --orange: #00e5ff !important;
+  --pink: #ff2a85 !important;
+  --amber: #ff2a85 !important;
+  --acid: #00ffa3 !important;
+  --red: #ff2a85 !important;
+}
+
+.mark {
+  background: linear-gradient(145deg, #00e5ff 0%, #6a11cb 55%, #ff2a85 100%) !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 18px rgba(255, 42, 133, 0.35) !important;
+}
+
+.mark::after,
+.deck::before,
+.deck::after,
+.hero::before,
+.about-hero::before,
+[class*="hazard"],
+[class*="stripe"] {
+  background: linear-gradient(90deg, #00e5ff 0%, #ff2a85 100%) !important;
+}
+
+.app-shell {
+  box-shadow: inset 2px 0 0 -1px rgba(255, 42, 133, 0.55) !important;
+}
+
+.live-badge {
+  border-color: rgba(255, 42, 133, 0.5) !important;
+  background: rgba(255, 42, 133, 0.12) !important;
+  color: #ff8ec0 !important;
+}
+
+.listeners svg {
+  stroke: #ff2a85 !important;
+}
+
+.ticker-sep {
+  background: #ff2a85 !important;
+}
+
+[class*="card"],
+[class*="box"],
+[class*="panel"],
+[class*="deck"],
+[class*="hero"],
+[class*="stream"],
+[class*="chat-id"],
+[class*="about"],
+[class*="stat"],
+[class*="badge"],
+[class*="bitrate"] {
+  border-color: rgba(255, 42, 133, 0.35) !important;
+}
+
+.view {
+  padding-bottom: 96px !important;
+    }
+    
