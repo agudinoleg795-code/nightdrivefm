@@ -46,8 +46,8 @@ function Shell() {
             display: flex !important;
             flex-direction: column !important;
             overflow: hidden !important;
-            border-left: 1px solid rgba(255, 107, 0, 0.2);
-            border-right: 1px solid rgba(255, 107, 0, 0.2);
+            border-left: 1px solid rgba(0, 229, 255, 0.2);
+            border-right: 1px solid rgba(0, 229, 255, 0.2);
           }
 
           .desktop-grid {
@@ -77,7 +77,7 @@ function Shell() {
             overflow-y: auto;
             padding-right: 2px;
             scrollbar-width: thin;
-            scrollbar-color: rgba(255, 107, 0, 0.4) transparent;
+            scrollbar-color: rgba(0, 229, 255, 0.4) transparent;
           }
 
           .desktop-col > * {
