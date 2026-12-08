@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  --color-accent: #ff5a1f;
+  --color-accent: #00e5ff;
   --font-sans: "Roboto", system-ui, sans-serif;
   --font-display: "Oswald", "Arial Narrow", sans-serif;
   --font-russo: "Russo One", "Oswald", sans-serif;
@@ -9,22 +9,23 @@
 }
 
 :root {
-  --bg: #050608;
-  --ink: #ebe5d9;
-  --muted: #8d9198;
-  --dim: #5f646c;
-  --line: rgba(235, 229, 217, 0.13);
-  --line-soft: rgba(235, 229, 217, 0.065);
-  --orange: #ff5a1f;
-  --amber: #ffb257;
-  --acid: #d8ff5c;
-  --red: #ff4d4d;
-  --green: #6ee7a0;
+  --bg: #06050d;
+  --ink: #e4f0ff;
+  --muted: #7f8ea8;
+  --dim: #4c566e;
+  --line: rgba(0, 229, 255, 0.16);
+  --line-soft: rgba(0, 229, 255, 0.08);
+  --orange: #00e5ff;
+  --amber: #b829ff;
+  --acid: #00ffa3;
+  --red: #ff3b7f;
+  --green: #00ffa3;
   --font-sans: "Roboto", system-ui, sans-serif;
   --font-display: "Oswald", "Arial Narrow", sans-serif;
   --font-russo: "Russo One", "Oswald", sans-serif;
-  --font-mono: "Share Tech Mono", ui-monospace, "SFMono-Regular", monospace;
+  --font-mono: "Share Tech Mono", ui-monospace, SFMono-Regular, monospace;
 }
+
 
 * {
   box-sizing: border-box;
