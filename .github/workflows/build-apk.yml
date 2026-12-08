@@ -27,7 +27,8 @@ jobs:
         run: |
           npm install @capacitor/core @capacitor/cli @capacitor/android
           npx cap init "NightDrive FM" "com.nightdrive.fm" --web-dir dist
-          npx cap add android
+          npx cap add android 
+          pip install Pillow
           python3 -c '
           from PIL import Image
           import glob
