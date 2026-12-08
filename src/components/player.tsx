@@ -73,7 +73,7 @@ export function PlayerView() {
   return (
     <section className={cn("view", tab === "player" && "active")}>
       <div className={cn("hero", (playing || connecting) && "playing")}>
-        <img className="hero-img" src={IMAGES.stage} alt="Подземная сцена БУНКЕР 36" draggable={false} />
+        <img className="hero-img" src={IMAGES.stage} alt="NIGHT DRIVE" draggable={false} />
         <div className="hero-shade" />
         <span className="hc tl" />
         <span className="hc tr" />
@@ -96,7 +96,7 @@ export function PlayerView() {
           </div>
           <div className="hero-cover-wrap">
             <div className="hero-vinyl" />
-            <img className="hero-cover" src={IMAGES.cover} alt="Обложка БУНКЕР 36" draggable={false} />
+            <img className="hero-cover" src={IMAGES.cover} alt="Обложка NIGHT DRIVE" draggable={false} />
           </div>
         </div>
       </div>
