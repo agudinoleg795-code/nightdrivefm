@@ -18,15 +18,15 @@ function Ticker() {
     <div className="ticker-group" aria-hidden="true">
       <span>ОНЛАЙН-ЭФИР 24/7</span>
       <i className="ticker-sep" />
-      <b>ROCK / METAL / PUNK</b>
+      <b>SYNTHWAVE / RELAX / LO-FI</b>
       <i className="ticker-sep" />
       <span>AUTO-DJ</span>
       <i className="ticker-sep" />
       <span>128 / 32 KBPS</span>
       <i className="ticker-sep" />
-      <b>БЕЗ ЦЕНЗУРЫ</b>
+      <b>НОЧНОЙ ДРАЙВ</b>
       <i className="ticker-sep" />
-      <span>БУНКЕР 36</span>
+      <span>NIGHT DRIVE FM</span>
       <i className="ticker-sep" />
     </div>
   );
@@ -56,11 +56,11 @@ export function TopBar({ online }: { online: number }) {
   return (
     <header className="topbar">
       <div className="topbar-row">
-        <div className="mark">36</div>
+        <div className="mark">ND</div>
         <div className="brand-copy">
           <div className="brand-kicker">ОНЛАЙН-РАДИО • 24/7</div>
           <div className="brand-name">
-            БУНКЕР <em>36</em>
+            NIGHT <em>DRIVE</em>
           </div>
         </div>
         <div className="top-actions">
@@ -98,8 +98,8 @@ export function TopBar({ online }: { online: number }) {
 const NAV: { id: Tab; label: string; icon: ReactNode }[] = [
   { id: "player", label: "Плеер", icon: <DiscIcon /> },
   { id: "ether", label: "Эфир", icon: <ListIcon /> },
-  { id: "chat", label: "Рация", icon: <ChatIcon /> },
-  { id: "bunker", label: "Бункер", icon: <InfoIcon /> },
+  { id: "chat", label: "Чат", icon: <ChatIcon /> },
+  { id: "bunker", label: "О радио", icon: <InfoIcon /> },
 ];
 
 export function BottomNav() {
@@ -168,13 +168,13 @@ export function NickModal({
   return (
     <div className="modal-backdrop" onClick={onClose}>
       <div className="modal-card" onClick={(e) => e.stopPropagation()}>
-        <div className="modal-kicker">ИДЕНТИФИКАЦИЯ В ЭФИРЕ</div>
-        <div className="modal-title">Твой позывной</div>
+        <div className="modal-kicker">ВХОД В ЭФИРНЫЙ ЧАТ</div>
+        <div className="modal-title">Твой никнейм</div>
         <input
           className="modal-input"
           value={val}
           maxLength={22}
-          placeholder="Например: Сталкер-36"
+          placeholder="Например: NightRider"
           autoFocus
           onChange={(e) => setVal(e.target.value)}
           onKeyDown={(e) => {
