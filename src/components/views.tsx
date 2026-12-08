@@ -1,17 +1,17 @@
 import { useEffect, useRef, useState, type CSSProperties, type FormEvent } from "react";
 import { useRadio } from "../store";
 import type { useChat } from "../hooks/useChat";
-import { isOnAir, streamUrl, VK_URL } from "../lib/radio";
+import { isOnAir, streamUrl } from "../lib/radio";
 import type { ReplyTo } from "../lib/chat";
 import { cn } from "../utils/cn";
 import { IMAGES } from "../assets/images";
-import { ArrowUpRightIcon, CheckIcon, CopyIcon, RadioIcon, SendIcon, SignalIcon } from "./icons";
+import { CheckIcon, CopyIcon, RadioIcon, SendIcon, SignalIcon } from "./icons";
 
 const EMOJIS = [
-  "🤘", "🔥", "💀", "🎸", "☢️", "😈", "🍺",
+  "🌃", "🔥", "💜", "🎸", "✨", "😈", "🚗",
   "😎", "👍", "💥", "⚡", "😂", "🤯", "🤝",
-  "🫡", "🥃", "☠️", "🎧", "👊", "🤟", "😤",
-  "🤠", "🧨", "🍻", "🙃", "🦇", "👁️", "🕸️",
+  "🫡", "🍸", "🌙", "🎧", "👊", "🤟", "😤",
+  "🎶", "💎", "🥂", "🙃", "🌌", "👁️", "🚀",
 ];
 
 const AVATAR_COLORS = ["#ff8a3d", "#ffc95c", "#c9f45a", "#7fd4c1", "#8fb7ff", "#d99bff", "#ff8fa3"];
@@ -111,11 +111,11 @@ export function EtherView() {
           </button>
         </div>
         <div className="tags">
-          <span className="tag">ROCK</span>
-          <span className="tag">METAL</span>
-          <span className="tag">PUNK</span>
-          <span className="tag">GRUNGE</span>
-          <span className="tag">UNDERGROUND</span>
+          <span className="tag">SYNTHWAVE</span>
+          <span className="tag">RELAX</span>
+          <span className="tag">LO-FI</span>
+          <span className="tag">RETROWAVE</span>
+          <span className="tag">CHILLOUT</span>
         </div>
         {quality32Available === false && (
           <div className="panel-foot">
@@ -243,7 +243,7 @@ export function ChatView({
 
         {chat.messages.map(([id, m]) => {
           const mine = m.sid === chat.sid;
-          const author = m.nick || "Сталкер";
+          const author = m.nick || "Driver";
           return (
             <div key={id} className={cn("msg-wrap", mine && "mine")}>
               <span className="avatar" style={avatarStyle(author)}>
@@ -401,35 +401,18 @@ export function BunkerView({ online }: { online: number }) {
           <span className="spec-value">128 / 32 KBPS</span>
         </div>
         <div className="spec-row">
-          <span className="spec-label">РЕЗЕРВ 32 KBPS</span>
-          <span
-            className={cn(
-              "spec-value",
-              quality32Available === false ? "off" : quality32Available === true ? "on" : "",
-            )}
-          >
-            {quality32Available === false ? "НЕДОСТУПЕН" : quality32Available === true ? "ДОСТУПЕН" : "ПРОВЕРКА"}
-          </span>
-        </div>
-        <div className="spec-row">
-          <span className="spec-label">КОДЕК</span>
-          <span className="spec-value">MP3 • STEREO</span>
-        </div>
+  <span className="spec-label">КОДЕК</span>
+  <span className="spec-value">MP3 · STEREO</span>
+</div>
+        
+        
         <div className="spec-row">
           <span className="spec-label">РЕЖИМ</span>
           <span className="spec-value">24/7 • AUTO-DJ</span>
         </div>
       </div>
 
-      <div className="section-label">СВЯЗЬ</div>
-      <a href={VK_URL} target="_blank" rel="noopener noreferrer" className="vk-link">
-        <span className="vk-mark">VK</span>
-        <span className="vk-info">
-          <span className="vk-title">Официальное сообщество ВКонтакте</span>
-          <span className="vk-sub">ТРЕКИ • ПОДБОРКИ • ЭФИР</span>
-        </span>
-        <ArrowUpRightIcon />
-      </a>
+      
 
       <button className={cn("copy-btn", copied && "done")} onClick={copy}>
         {copied ? <CheckIcon /> : <CopyIcon />}
