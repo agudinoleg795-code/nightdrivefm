@@ -259,32 +259,33 @@ export function PlayerView() {
           <span className="queue-tag">ИГРАЛ</span>
         </button>
       </div>
-        {typeof navigator !== "undefined" && !navigator.userAgent.includes("wv") && (
-          <a
-            href="https://github.com/agudinoleg795-code/bunker36fm/raw/main/bunker36%20(1).apk"
-            download="bunker36 (1).apk"
-            style={{
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              gap: "8px",
-              marginTop: "12px",
-              padding: "12px 16px",
-              background: "linear-gradient(180deg, #ff6a00 0%, #d94800 100%)",
-              color: "#0b0b0b",
-              fontWeight: 800,
-              fontSize: "12px",
-              letterSpacing: "1.2px",
-              textTransform: "uppercase",
-              textDecoration: "none",
-              borderRadius: "6px",
-              border: "1px solid #ff8c3a",
-              boxShadow: "0 0 14px rgba(255, 90, 0, 0.3)",
-            }}
-          >
-            📲 СКАЧАТЬ ПРИЛОЖЕНИЕ (ANDROID APK)
-          </a>
-        )}
+              {typeof navigator !== "undefined" && !navigator.userAgent.includes("wv") && (
+        <a
+          href="https://github.com/agudinoleg795-code/nightdrivefm/raw/main/nightdrive.apk"
+          download="nightdrive.apk"
+          style={{
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            gap: "8px",
+            marginTop: "12px",
+            padding: "12px 16px",
+            background: "linear-gradient(180deg, #00e5ff 0%, #0099cc 100%)",
+            color: "#06050d",
+            fontWeight: 800,
+            fontSize: "12px",
+            letterSpacing: "1.2px",
+            textTransform: "uppercase",
+            textDecoration: "none",
+            borderRadius: "6px",
+            border: "1px solid #66f2ff",
+            boxShadow: "0 0 14px rgba(0, 229, 255, 0.35)",
+          }}
+        >
+          📲 СКАЧАТЬ ПРИЛОЖЕНИЕ (ANDROID APK)
+        </a>
+      )}
+            
       
       <div className="player-note">ПРЯМОЙ ОНЛАЙН-ПОТОК · БЕЗ РЕКЛАМЫ · 24/7</div>
     </section>
