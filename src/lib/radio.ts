@@ -1,8 +1,8 @@
-// Потоки и статус радиостанции БУНКЕР 36 (myradio24)
-export const STREAM_128 = "https://myradio24.org/bunker36fm";
-export const STREAM_32 = "https://myradio24.org/bunker36fm_32";
-export const STATUS_URL = "https://myradio24.com/users/bunker36fm/status.json";
-export const VK_URL = "https://vk.com/club232186268";
+// Потоки и статус радиостанции NIGHT DRIVE FM (myradio24)
+export const STREAM_128 = "https://myradio24.org";
+export const STREAM_32 = "https://myradio24.org";
+export const STATUS_URL = "https://myradio24.com";
+export const VK_URL = "https://vk.com";
 
 export type Quality = 128 | 32;
 
