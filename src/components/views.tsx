@@ -41,8 +41,7 @@ export function EtherView() {
     history,
     quality,
     setQuality,
-    quality32Available,
-    recheck32,
+    
     playing,
     connecting,
   } = useRadio();
@@ -102,13 +101,7 @@ export function EtherView() {
             <b>128</b>
             <span>KBPS · ОСНОВНОЙ</span>
           </button>
-          <button
-            className={cn("channel", quality === 32 && "active", quality32Available === false && "offline")}
-            onClick={() => setQuality(32)}
-          >
-            <b>32</b>
-            <span>{quality32Available === false ? "KBPS · НЕДОСТУПЕН" : "KBPS · РЕЗЕРВ"}</span>
-          </button>
+          
         </div>
         <div className="tags">
           <span className="tag">SYNTHWAVE</span>
@@ -117,12 +110,7 @@ export function EtherView() {
           <span className="tag">RETROWAVE</span>
           <span className="tag">CHILLOUT</span>
         </div>
-        {quality32Available === false && (
-          <div className="panel-foot">
-            Резервный поток 32 kbps отключён на стороне станции.
-            <button onClick={recheck32}>ПРОВЕРИТЬ СНОВА</button>
-          </div>
-        )}
+        
       </div>
 
       <div className="log">
@@ -211,7 +199,7 @@ export function ChatView({
           {nick.slice(0, 1).toUpperCase()}
         </div>
         <div className="nick-info">
-          <div className="lbl">ТВОЙ ПОЗЫВНОЙ</div>
+          <div className="lbl">ТВОЙ НИК</div>
           <div className="nick">{nick}</div>
         </div>
         <button className="change-btn" onClick={onChangeNick}>
