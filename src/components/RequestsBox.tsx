@@ -102,7 +102,7 @@ export function RequestsBox() {
             style={sBtn}
             onClick={() => { setFormOpen((v) => !v); setTableOpen(false); }}
           >
-            {formOpen ? "ЗАКРЫТЬ" : "+ ПРЕДЛОЖИТЬ ТРЕК"}
+            {formOpen ? "ЗАКРЫТЬ" : "🎵 ЗАКАЗАТЬ В ЭФИР"}
           </button>
           {isDj ? (
             <button type="button" style={{ ...sMini, background: "#132a24", color: "#00ffa3", border: "1px solid #00ffa3" }} onClick={() => { setIsDj(false); localStorage.removeItem("nd_dj_auth"); }}>DJ ON</button>
