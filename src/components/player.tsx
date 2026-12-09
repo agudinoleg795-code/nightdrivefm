@@ -25,6 +25,7 @@ export function PlayerView() {
     togglePlay,
     quality,
 setQuality,
+    recheck32,
     
     volume,
     setVolume,
@@ -141,7 +142,8 @@ setQuality,
             ))}
           </div>
         </div>
-
+<div className="deck-main">
+                              
                <div className="deck-side">
          <span className="micro">БИТРЕЙТ</span>
          <div className="q-toggle">
