@@ -143,28 +143,16 @@ export function PlayerView() {
           </div>
         </div>
 
-        <div className="deck-main">
-          <div className="deck-side">
-            <span className="micro">БИТРЕЙТ</span>
-            <div className="q-toggle">
-              <button className={cn("q-btn", quality === 128 && "active")} onClick={() => setQuality(128)}>
-                128
-              </button>
-              <button
-                className={cn(
-                  "q-btn",
-                  quality === 32 && "active",
-                  quality32Available === false && "unavailable",
-                )}
-                onClick={() => setQuality(32)}
-                title={quality32Available === false ? "Поток 32 kbps сейчас отключён на сервере станции" : "Резервный поток 32 kbps"}
-              >
-                32
-              </button>
-            </div>
-            {quality32Available === false && <span className="q-hint bad">РЕЗЕРВ OFFLINE</span>}
-            {quality32Available === null && <span className="q-hint">ПРОВЕРКА…</span>}
-          </div>
+               <div className="deck-side">
+         <span className="micro">БИТРЕЙТ</span>
+         <div className="q-toggle">
+           <button className="q-btn active" onClick={() => setQuality(128)}>
+             128 KBPS
+           </button>
+         </div>
+         <span className="q-hint" style={{ color: "#00ffa3" }}>STEREO HD</span>
+       </div>
+        
 
           <div className="play-wrap">
             <span className={cn("play-ring", connecting && "fast")} />
