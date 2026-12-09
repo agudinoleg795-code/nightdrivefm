@@ -24,9 +24,8 @@ export function PlayerView() {
     connecting,
     togglePlay,
     quality,
-    setQuality,
-    quality32Available,
-    recheck32,
+setQuality,
+    
     volume,
     setVolume,
     toggleMute,
